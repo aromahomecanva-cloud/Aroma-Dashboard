@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-01T17:14:00.514282Z",
+"updated_at": "2026-12-02T22:36:38.548490Z",
 "rows": [
 {
 "date": "2026-10-26",
@@ -401,9 +401,20 @@
 "date": "2026-12-02",
 "shop_id": 434961385,
 "campaign_id": "187360200",
-"impression": 2,
+"impression": 372,
+"clicks": 16,
+"expense": 3480,
+"broad_gmv": 0,
+"broad_order": 0,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 434961385,
+"campaign_id": "187360200",
+"impression": 21,
 "clicks": 0,
-"expense": 64,
+"expense": 447,
 "broad_gmv": 0,
 "broad_order": 0,
 "broad_item_sold": 0
@@ -819,11 +830,22 @@
 "date": "2026-12-02",
 "shop_id": 434961385,
 "campaign_id": "193319396",
-"impression": 2,
+"impression": 313,
+"clicks": 3,
+"expense": 26851,
+"broad_gmv": 115000,
+"broad_order": 1,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 434961385,
+"campaign_id": "193319396",
+"impression": 40,
 "clicks": 1,
-"expense": 3,
-"broad_gmv": 0,
-"broad_order": 0,
+"expense": 3482,
+"broad_gmv": 105984,
+"broad_order": 1,
 "broad_item_sold": 0
 },
 {
@@ -1237,9 +1259,20 @@
 "date": "2026-12-02",
 "shop_id": 434961385,
 "campaign_id": "193319397",
-"impression": 6,
-"clicks": 0,
-"expense": 139,
+"impression": 944,
+"clicks": 14,
+"expense": 45585,
+"broad_gmv": 191160,
+"broad_order": 1,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 434961385,
+"campaign_id": "193319397",
+"impression": 118,
+"clicks": 2,
+"expense": 14712,
 "broad_gmv": 0,
 "broad_order": 0,
 "broad_item_sold": 0
@@ -1578,9 +1611,20 @@
 "date": "2026-12-02",
 "shop_id": 434961385,
 "campaign_id": "198181306",
-"impression": 41,
-"clicks": 4,
-"expense": 4636,
+"impression": 749,
+"clicks": 31,
+"expense": 110445,
+"broad_gmv": 0,
+"broad_order": 0,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 434961385,
+"campaign_id": "198181306",
+"impression": 5,
+"clicks": 0,
+"expense": 0,
 "broad_gmv": 0,
 "broad_order": 0,
 "broad_item_sold": 0
@@ -1938,6 +1982,28 @@
 "broad_item_sold": 0
 },
 {
+"date": "2026-12-02",
+"shop_id": 434961385,
+"campaign_id": "199204954",
+"impression": 2615,
+"clicks": 107,
+"expense": 550000,
+"broad_gmv": 2477713,
+"broad_order": 12,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 434961385,
+"campaign_id": "199204954",
+"impression": 474,
+"clicks": 17,
+"expense": 90772,
+"broad_gmv": 676200,
+"broad_order": 1,
+"broad_item_sold": 0
+},
+{
 "date": "2026-10-26",
 "shop_id": 727941567,
 "campaign_id": "167493161",
@@ -2172,11 +2238,22 @@
 "date": "2026-12-02",
 "shop_id": 727941567,
 "campaign_id": "167493161",
-"impression": 12,
-"clicks": 1,
-"expense": 1250,
-"broad_gmv": 0,
-"broad_order": 0,
+"impression": 3123,
+"clicks": 124,
+"expense": 108649,
+"broad_gmv": 751000,
+"broad_order": 6,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 727941567,
+"campaign_id": "167493161",
+"impression": 404,
+"clicks": 2,
+"expense": 8071,
+"broad_gmv": 49000,
+"broad_order": 1,
 "broad_item_sold": 0
 },
 {
@@ -2942,9 +3019,20 @@
 "date": "2026-12-02",
 "shop_id": 727941567,
 "campaign_id": "195109635",
-"impression": 163,
-"clicks": 1,
-"expense": 10989,
+"impression": 2296,
+"clicks": 44,
+"expense": 134227,
+"broad_gmv": 398000,
+"broad_order": 2,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 727941567,
+"campaign_id": "195109635",
+"impression": 1,
+"clicks": 0,
+"expense": 0,
 "broad_gmv": 0,
 "broad_order": 0,
 "broad_item_sold": 0
@@ -3145,6 +3233,28 @@
 "expense": 0,
 "broad_gmv": 199000,
 "broad_order": 1,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-02",
+"shop_id": 727941567,
+"campaign_id": "195573467",
+"impression": 7598,
+"clicks": 214,
+"expense": 550000,
+"broad_gmv": 2986000,
+"broad_order": 14,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 727941567,
+"campaign_id": "195573467",
+"impression": 1370,
+"clicks": 41,
+"expense": 98035,
+"broad_gmv": 697000,
+"broad_order": 2,
 "broad_item_sold": 0
 },
 {
@@ -3566,6 +3676,17 @@
 "broad_item_sold": 0
 },
 {
+"date": "2026-12-02",
+"shop_id": 727941567,
+"campaign_id": "198527315",
+"impression": 2,
+"clicks": 0,
+"expense": 0,
+"broad_gmv": 0,
+"broad_order": 0,
+"broad_item_sold": 0
+},
+{
 "date": "2026-11-16",
 "shop_id": 727941567,
 "campaign_id": "198536591",
@@ -3723,11 +3844,22 @@
 "date": "2026-12-02",
 "shop_id": 727941567,
 "campaign_id": "199280913",
-"impression": 33,
-"clicks": 3,
-"expense": 2930,
-"broad_gmv": 0,
-"broad_order": 0,
+"impression": 2784,
+"clicks": 74,
+"expense": 500000,
+"broad_gmv": 2635000,
+"broad_order": 11,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 727941567,
+"campaign_id": "199280913",
+"impression": 375,
+"clicks": 15,
+"expense": 48412,
+"broad_gmv": 125000,
+"broad_order": 1,
 "broad_item_sold": 0
 },
 {
@@ -3781,6 +3913,28 @@
 "impression": 233,
 "clicks": 4,
 "expense": 11967,
+"broad_gmv": 0,
+"broad_order": 0,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-02",
+"shop_id": 727941567,
+"campaign_id": "206783632",
+"impression": 650,
+"clicks": 6,
+"expense": 13575,
+"broad_gmv": 0,
+"broad_order": 0,
+"broad_item_sold": 0
+},
+{
+"date": "2026-12-03",
+"shop_id": 727941567,
+"campaign_id": "206783632",
+"impression": 52,
+"clicks": 0,
+"expense": 637,
 "broad_gmv": 0,
 "broad_order": 0,
 "broad_item_sold": 0
