@@ -48,6 +48,26 @@ def build_reviewer_page(data, out_path, template="dashboard_template/reviewer.ht
     print(f"Wrote {out_path} ({len(html) / 1024:,.0f} KiB) — trang Shopee Ads cho người xét duyệt.")
 
 
+def build_hub_summary(data, out_path, updated_str=""):
+    """File NHỎ cho Aroma Hub (khối "Overall performance" ở trang chủ hub, thêm 03/12/2026).
+    Gộp dailyData theo (ngày, kênh): doanh thu thuần (gross_revenue), ads spend (Meta + Shopee/TikTok,
+    đúng như card "Tổng Ads" tab Tổng quan), số đơn. Hub đọc file này qua Service Binding + mật khẩu
+    dashboard (worker/index.js vẫn chặn Basic Auth như mọi file khác) -- KHÔNG có COGS/phí/margin."""
+    agg = {}
+    for r in data.get("daily", []):
+        k = (r["date"], r.get("channel") or "other")
+        a = agg.setdefault(k, [0.0, 0.0, 0])
+        a[0] += r.get("gross_revenue") or 0
+        a[1] += r.get("ads_spend") or 0
+        a[2] += r.get("orders") or 0
+    rows = [[d, ch, round(v[0]), round(v[1]), int(v[2])] for (d, ch), v in sorted(agg.items())]
+    payload = {"v": 1, "updated_at": updated_str, "cols": ["date", "channel", "revenue", "ads", "orders"], "rows": rows}
+    os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Wrote {out_path} ({os.path.getsize(out_path) / 1024:,.0f} KiB, {len(rows)} dòng) — dữ liệu cho Aroma Hub.")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data.json")
@@ -162,6 +182,7 @@ def main():
     )
 
     build_reviewer_page(data, os.path.join(os.path.dirname(args.out) or ".", "reviewer.html"))
+    build_hub_summary(data, os.path.join(os.path.dirname(args.out) or ".", "hub-summary.json"), updated_str)
 
     missing = data.get("shopee_ads_missing_dates")
     if missing:
