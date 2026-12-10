@@ -14,22 +14,22 @@
       "saved_at": "2026-11-06T02:59:43.154Z",
       "shop_tokens": {
         "434961385": {
-          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGOn3s88BIAEo9enk2AYwz-7Q7ws4AUABSAM.gCKRzt5D5k-z3Dd0Xjm5SOo_2J_aMz4zrv1yJSlF6IM",
-          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGOn3s88BIAIo9enk2AYwr_qtngU4AUABSAM.OPgLbx632h_uzbGmVz74lnlf_qqZRXVeUB-5UeNurkI",
-          "access_expire_at": 1796828469,
-          "saved_at": "2026-12-09T11:01:09.889823Z"
+          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGOn3s88BIAEo2PPn2AYwgcyOuAM4AUABSAM.rUJtm_4NafuC5jwPRbcfx79CugeWbJMNR7egIT6fPlY",
+          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGOn3s88BIAIo2PPn2AYw0O7wzQ04AUABSAM.z1ubWHbsO5lDr4HbJmbFupFvLl0t5JDJhTa8_LAnHQ8",
+          "access_expire_at": 1796878872,
+          "saved_at": "2026-12-10T01:01:12.783737Z"
         },
         "727941567": {
-          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGL-DjtsCIAEo-unk2AYwhamrzwQ4AUABSAM.c8CDN4OvA92nqQlCv3wDOx8IKBMPUdsenCH-HrH7waw",
-          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGL-DjtsCIAIo-unk2AYw4Ze71AU4AUABSAM.4InTVy0P1gGugA99b31y1YojG4ww5uqwt_1zoNCD2-k",
-          "access_expire_at": 1796828474,
-          "saved_at": "2026-12-09T11:01:14.339381Z"
+          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGL-DjtsCIAEo3fPn2AYw8puKcDgBQAFIAw.heFiaJm895ifqOXwsrXhFYVWcmy1TVJWNNMQWhwFYTA",
+          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGL-DjtsCIAIo3fPn2AYwtqqqngQ4AUABSAM.jwqVgMw-AqyhbFjJFI_zhdxoGtAolp5TMmLmqlOW2Nw",
+          "access_expire_at": 1796878877,
+          "saved_at": "2026-12-10T01:01:17.557718Z"
         },
         "1207848008": {
-          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGMiY-b8EIAEo_-nk2AYww-WQ2Ac4AUABSAM.5SaJEbZM17ozXjM2dPoiYG_Y1xeYod04C8paA5dClBs",
-          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGMiY-b8EIAIo_-nk2AYw-4mxwA04AUABSAM.fdtpg57SMQ8BPrPf5Dz1Q_tyO4N0-hbQc8v-rtnvRiw",
-          "access_expire_at": 1796828479,
-          "saved_at": "2026-12-09T11:01:19.550789Z"
+          "access_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGMiY-b8EIAEo4vPn2AYwysyp6QM4AUABSAM.4zefKYnBhoGWxlfl2sj8fz0IEU2QoQgoP7Du4HY2xeY",
+          "refresh_token": "eyJhbGciOiJIUzI1NiJ9.CPeffRABGMiY-b8EIAIo4vPn2AYw_cK9jgY4AUABSAM.V8jLnpG2_GJjGQOVanSBAO92GodmOP8MWVr9uRmcQpY",
+          "access_expire_at": 1796878882,
+          "saved_at": "2026-12-10T01:01:22.584180Z"
         }
       }
     }
