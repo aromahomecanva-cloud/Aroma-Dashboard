@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-11T01:01:15.875760Z",
+"updated_at": "2026-12-11T06:01:09.938211Z",
 "rows": [
 {
 "date": "2026-08-01",
@@ -1853,15 +1853,15 @@
 "date": "2026-12-11",
 "shop_id": 434961385,
 "shop_name": "Aroma Story - Góc Hương Thơm",
-"expense": 112950,
-"impression": 2652,
-"clicks": 103,
-"direct_order": 3,
-"broad_order": 3,
-"direct_gmv": 556440,
-"broad_gmv": 556440,
-"direct_item_sold": 4,
-"broad_item_sold": 4
+"expense": 425239,
+"impression": 6649,
+"clicks": 224,
+"direct_order": 7,
+"broad_order": 7,
+"direct_gmv": 2138347,
+"broad_gmv": 2138347,
+"direct_item_sold": 12,
+"broad_item_sold": 12
 },
 {
 "date": "2026-08-01",
@@ -3715,15 +3715,15 @@
 "date": "2026-12-11",
 "shop_id": 727941567,
 "shop_name": "Aroma Story - The Art Of Scent",
-"expense": 412760,
-"impression": 6404,
-"clicks": 212,
-"direct_order": 10,
-"broad_order": 13,
-"direct_gmv": 1679000,
-"broad_gmv": 2529000,
-"direct_item_sold": 13,
-"broad_item_sold": 16
+"expense": 1290541,
+"impression": 16169,
+"clicks": 575,
+"direct_order": 26,
+"broad_order": 32,
+"direct_gmv": 5322000,
+"broad_gmv": 7377000,
+"direct_item_sold": 32,
+"broad_item_sold": 49
 },
 {
 "date": "2026-08-01",
